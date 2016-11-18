@@ -1,14 +1,17 @@
 Welcome to Punnett Squares!
 
-Our application is very particular on its inputs - don't mess it up!
-Parent 1 is the parent in charge of the rows.
-Parent 2 is the parent in charge of the columns.
+Our application is very particular on its inputs.
 
-Format for either parent is: AaBb
+Parent 1 is the parent used fpr rows.
+Parent 2 is the parent used for columns.
+
+Format for either parent is: AaBb (Dihybrid) or Tt (Monohybrid). Pick any letters you want.
 
 No spaces, only 4 letters, 2 of the same then 2 of the same.
 Easy, so good luck with those Punnett Squares!
 
-Flags:
---dps = Dihybrid Punnett Square
---mps = Monohybrid Punnett Square
+Flags (NYI):
+
+--bpd = Biology, Punnett Squares, Dihybrid Punnett Square
+
+--bpm = Biology, Punnett Squares, Monohybrid Punnett Square
