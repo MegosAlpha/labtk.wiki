@@ -10,7 +10,7 @@ Format for either parent is: AaBb (Dihybrid) or Tt (Monohybrid). Pick any letter
 No spaces, only 4 letters, 2 of the same then 2 of the same.
 Easy, so good luck with those Punnett Squares!
 
-Flags (NYI):
+Flags (Now Available!):
 
 --bpd = Biology, Punnett Squares, Dihybrid Punnett Square
 
